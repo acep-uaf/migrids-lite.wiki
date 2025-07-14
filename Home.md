@@ -1,1 +1,3 @@
-Welcome to the migrids-lite wiki!
+Welcome to the MiGRIDS-Lite wiki!
+
+MiGRIDS Lite is built around an energy balance algorithm first initiated by William "Bill" Thomson at the [Alaska Village Electric Cooperative](https://avec.org/about/our-cooperative/) and further developed at the [Alaska Center for Energy and Power](https://www.uaf.edu/acep/) by Nathan Green and Jeremy Vandermeer. A MATLAB script was created, and the results were found to be only a few percent different from more rigorous calculations done in [MiGRIDS](https://github.com/acep-uaf/MiGRIDS). Using the MATLAB script as a base, Bax Bond generalized it into a Python package leveraging the [pandas](https://pandas.pydata.org/) package.
