@@ -9,5 +9,5 @@ An hourly timeseries of the renewable energy available. In MiGRIDS Lite, it is e
 ### **Spinning reserve** 
 Also known as operating reserve, it is the overhead capacity needed if either the resource availability drops or the load increases.
 
-### **Storage**
-An energy storage device defined by rated input/charge, output/discharge, and storage capacity. Most commonly, these are known as batteries. These are treated as technology agnostic, like the resource.
+### **Storage/Battery**
+An energy storage device defined by rated input/charge, output/discharge, and storage capacity. Most commonly, these are known as batteries. For MiGRIDS Lite, these terms are used interchangeably. These are treated as technology agnostic, like the resource.
