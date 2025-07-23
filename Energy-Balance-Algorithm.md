@@ -12,8 +12,10 @@ All of these calculations are for each hourly timestep.
    * Naive diesel usage before minimum operating load requirements: $dummy \\_ diesel = load - wind$
       
 ## 2. Capacity and spinning reserve limited diesel outputs
-   * Diesel capacity required: $diesel \\_ cap \\_required = maximum(diesel_src_required, ~ dummy \\_ diesel * resource \\_ src \\_ multiplier$
-      * by default, the $resource \\_ src \\_ multiplier$ is 1 or 100%
-
+   * Diesel capacity required: $diesel \\_ cap \\_ required = maximum(diesel \\_ src \\_ required, ~ dummy \\_ diesel * resource \\_ src \\_ multiplier)$
+      * by default, the $resource \\_ src \\_ multiplier$ is 1 or 100%, so it covers all of the resource
+   * SRC limited diesel output: $src \\_ diesel \\_ output = maximum(diesel \\_ minimum \\_ operating \\_ load, ~ dummy \\_ diesel)$
+   * SRC limited resource to load: $src \\_ resource \\_ to \\_ load = load - src \\_ diesel \\_ output$
+   * SRC limited resource curtailed: $resource \\_ curtailed = resource - src \\_ resource \\_ to \\_ load$
 
 # Generator Time Shifting
