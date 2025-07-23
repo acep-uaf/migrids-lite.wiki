@@ -6,10 +6,11 @@ All of these calculations are for each hourly timestep.
 ## 1. Initial calculated values
    * Possible resource import directly to load: $possible \\_ resource \\_ import = minimum(load, ~ resource)$
    * Load spinning reserve capacity needed: $load \\_ src = src \\_ multiplier * load$
-      * by default, the $src \\_ multiplier$ is 10%.
+      * by default, the $src \\_ multiplier$ is 0.1 or 10%.
    * Diesel load spinning reserve capacity needed: $diesel \\_ src \\_ required = load \\_ src - storage \\_ discharge \\_ capacity$
       * if there is no battery, $storage \\_ discharge \\_ capacity$ is 0 and load spinning reserve and diesel spinning reserve are equal.
-   * Diesel resource spinning reserve capacity needed:
+   * Diesel resource spinning reserve capacity needed: $diesel \\_ resource \\_ src = load - wind*resource \\_ src \\_ multiplier$
+      * by default, the $resource \\_ src \\_ multiplier$ is 1 or 100%
 ## 2. Capacity and spinning reserve limited diesel outputs
 
 # Generator Time Shifting
