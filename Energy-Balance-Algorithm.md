@@ -1,0 +1,15 @@
+MiGRIDS Lite has two main parts of its algorithm, the spinning reserve calculations and the generator time shifting. The time shifting refers to the support a storage system can give to generators, allowing bigger generators to "time shift" their on time.  The spinning reserve calculations are dependent on the load and the resource, along with the spinning reserve [operational parameters](Operational-Parameters), which are multipliers.
+
+All of these calculations are for each hourly timestep.
+
+# Spinning Reserve Capacity
+## 1. Initial calculated values
+   * Possible resource import directly to load: $possible \\_ resource \\_ import = minimum(load, ~ resource)$
+   * Load spinning reserve capacity needed: $load \\_ src = src \\_ multiplier * load$
+      * by default, the $src \\_ multiplier$ is 10%.
+   * Diesel load spinning reserve capacity needed: $diesel \\_ src \\_ required = load \\_ src - storage \\_ discharge \\_ capacity$
+      * if there is no battery, $storage \\_ discharge \\_ capacity$ is 0 and load spinning reserve and diesel spinning reserve are equal.
+   * Diesel resource spinning reserve capacity needed:
+## 2. Capacity and spinning reserve limited diesel outputs
+
+# Generator Time Shifting
