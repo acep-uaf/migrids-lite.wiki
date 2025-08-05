@@ -31,12 +31,14 @@ __Windows__:
 (.venv) PS C:\Users\your_username\Documents\subdocument_folder>
 ```
 
+To stop the virtual environment, just use the command `deactivate` or close the terminal.
+
 ## Local\/Clone Repository Install
 Download the repository and unzip the file. Navigate to the top level file of the unzipped file, where the `pyproject.toml` is located. _With the virtual environment activated_, run the command
 ```
 pip install .
 ```
-That will install the dependencies (if they haven't been install already) and MiGRIDS Lite into the virtual environment.
+That will install the dependencies (if they haven't been installed already) and MiGRIDS Lite into the virtual environment.
 
 ## Python Package Index (PyPI)
 Coming soon!
