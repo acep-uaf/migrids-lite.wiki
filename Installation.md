@@ -34,7 +34,11 @@ __Windows__:
 To stop the virtual environment, just use the command `deactivate` or close the terminal.
 
 ## Local\/Clone Repository Install
-Download the repository and unzip the file. Navigate to the top level file of the unzipped file, where the `pyproject.toml` is located. _With the virtual environment activated_, run the command
+Either use
+```
+git clone https://github.com/acep-uaf/migrids-lite.git
+```
+Or download the repository and unzip the file. Navigate to the top level file of the unzipped file, where the `pyproject.toml` is located. _With the virtual environment activated_, run the command
 ```
 pip install .
 ```
