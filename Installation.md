@@ -38,7 +38,9 @@ Either use
 ```
 git clone https://github.com/acep-uaf/migrids-lite.git
 ```
-Or download the repository as a .zip and unzip the file. Navigate to the top level file, where the `pyproject.toml` is located. _With the virtual environment activated_, run the command
+Or download the repository as a .zip and unzip the file. 
+
+Navigate to the top level file, where the `pyproject.toml` is located. _With the virtual environment activated_, run the command
 ```
 pip install .
 ```
